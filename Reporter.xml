@@ -1,0 +1,11 @@
+<suite name="ReporterSuite">
+	<listeners>
+		<listener class-name="testNG_Basics.ExtentReportManger"/>
+	</listeners>
+	<test name="ExtentReport">
+		<classes>
+			<class name="listener_Demo.Test_OrangeHRM"/>
+		</classes>
+	</test>
+	
+</suite>

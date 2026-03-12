@@ -1,0 +1,17 @@
+<suite name="suite">
+	<test name="Test">
+		<groups> 
+			<run>
+				<include name = "sanity"/>
+				<include name = "regression"/>
+				<exclude name = "functional"/>
+			</run>
+		</groups>
+		<classes>
+			<class name="handle_Grouping.LoginTest"/>
+			<class name="handle_Grouping.SignupTest"/>
+			<class name="handle_Grouping.PaymentTest"/>
+		</classes>
+	</test>
+	
+</suite>
